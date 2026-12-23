@@ -26,9 +26,9 @@ const NON_LECTURE_MODEL_PATTERN =
 const PRE_TRANSITION_OFFSET_SECONDS = 0.5;
 const LONG_VIDEO_CHUNK_THRESHOLD_SECONDS = 1800;
 const DEFAULT_CHUNK_SECONDS = 1200;
-const MAX_CHUNKS = 4;
+const MAX_CHUNKS = 16;
 const CHUNK_CONCURRENCY = 2;
-const DEFAULT_REQUEST_TIMEOUT_MS = 120_000;
+const DEFAULT_REQUEST_TIMEOUT_MS = 300_000;
 const MAX_DISCOVERED_FALLBACK_MODELS = 2;
 
 const LECTURE_ANALYSIS_PROMPT = `You are an expert academic note-taker and textbook author analyzing a YouTube lecture video.
